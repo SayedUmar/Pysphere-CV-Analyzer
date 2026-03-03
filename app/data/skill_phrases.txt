@@ -1,0 +1,14 @@
+machine learning
+data analysis
+data science
+software engineering
+computer vision
+data structures
+system design
+unit testing
+integration testing
+continuous integration
+continuous delivery
+continuous deployment
+object oriented
+cloud computing
